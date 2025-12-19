@@ -1,0 +1,545 @@
+.Custom_container {
+  /* background-color: teal; */
+  width: 1200px;
+  margin: auto;
+  padding: 10px;
+}
+
+.Header {
+  width: 100%;
+  /* background-color: brown; */
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+  /* background-color: #ff4800; */
+  /* padding: 10px; */
+}
+.logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.herosection {
+  background-color: #ff5349;
+}
+
+.main_hero {
+  /* background-color: aquamarine; */
+  margin-top: -30px;
+}
+
+.hero_left {
+  /* background-color: tan; */
+  /* background-color: #ff5349; */
+  align-items: center;
+  display: flex;
+  padding: 10px;
+  width: 50%;
+  color: #fff;
+  /* height: 50vh; */
+}
+
+.heroHeading h1 {
+  font-size: 6rem;
+  font-weight: 600;
+  line-height: 73px;
+  text-transform: capitalize;
+}
+
+.text-hero {
+  font-size: 1.6rem;
+  padding: 20px 0px;
+  letter-spacing: 0.5px;
+}
+
+.GetStart {
+  font-size: 1.6rem;
+  padding: 10px 23px;
+  color: red;
+  letter-spacing: 0.5px;
+  background-color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero_img_area {
+  width: 100%;
+  /* background-color: rebeccapurple; */
+  padding: 10px;
+  /* height: 100%; */
+  position: relative;
+}
+
+.Image_Placeholder {
+  /* background-color: cadetblue; */
+  /* padding: 30px; */
+  width: 60%;
+  margin: auto;
+  height: auto;
+}
+
+.Image_Placeholder img {
+  width: 100%;
+  height: 100%;
+  transform: translateY(75px);
+}
+
+.Side_message {
+  display: flex;
+  gap: 10px;
+  background-color: #fff;
+  width: 200px;
+  padding: 12px 0px;
+  border-radius: 10px;
+  color: #1a293c;
+  font-size: 1.3rem;
+  font-weight: bold;
+  justify-content: center;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.connection_Fire {
+  top: 22%;
+  left: 40px;
+  position: absolute;
+}
+
+.Explore_world {
+  position: absolute;
+  bottom: 10%;
+  right: 20%;
+}
+
+.FeaturesSection {
+  /* background-color: rebeccapurple; */
+  margin-top: 50px;
+}
+
+.sectionTitle {
+  width: 100%;
+  /* background-color: aliceblue; */
+  text-align: center;
+}
+
+.sectionTitle h2 {
+  font-size: 4rem;
+  font-weight: 600;
+
+  color: #282722;
+}
+
+.sectionTitle h4 {
+  font-size: 2.1rem;
+  font-weight: 600;
+  margin-top: 5px;
+  color: #222222;
+}
+
+.Meet_AnyTime {
+  /* background-color: royalblue; */
+  padding: 10px;
+  margin-top: 50px;
+}
+
+.real_time_Chat {
+  width: 31%;
+  background-color: rgb(255, 255, 255);
+  padding: 20px 50px;
+  border-radius: 5px;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  margin-top: 25px;
+}
+
+.chat_heading {
+  display: flex;
+  gap: 8px;
+  font-weight: 600;
+  align-items: center;
+  /* background-color: red; */
+  text-align: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+
+.chat_para {
+  text-align: center;
+  /* padding: 0px 40px; */
+  /* background-color: #fff; */
+  font-size: 1.6rem;
+  color: #222222;
+  margin: 12px 0px;
+}
+
+.ConnectHub {
+  /* background-color: rebeccapurple; */
+  /* padding: 10px; */
+  width: 100%;
+  margin-top: 50px;
+}
+
+.ConnectHub_Col_1 {
+  /* background-color: rgb(71, 218, 255); */
+  width: 50%;
+  padding: 10px;
+}
+
+.mobileImage {
+  width: 100%;
+  height: auto;
+}
+.mobileImage img {
+  width: 100%;
+  height: 100%;
+}
+
+.Click_Sparks_Title {
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+}
+
+.Click_Sparks_Title h2 {
+  font-size: 4.5rem;
+  font-weight: 600;
+  line-height: 55px;
+  margin-top: 15px;
+  color: #222222;
+}
+
+.Click_Sparks_Title p {
+  font-size: 1.6rem;
+  color: #525252;
+  margin-top: 10px;
+}
+
+.Short_Video {
+  /* background-color: rgb(255, 255, 255); */
+  padding: 18px 40px 5px 20px;
+  padding-right: 20px;
+  border-radius: 5px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  margin-top: 10px;
+}
+
+.Short_Video .chat_heading {
+  justify-content: start;
+  color: #1a293c;
+}
+.Short_Video .chat_para {
+  text-align: start !important;
+  color: #525252;
+}
+
+.UserFeedback {
+  margin-top: 30px;
+  /* background-color: aqua; */
+  padding: 10px;
+  width: 100%;
+}
+
+.UserFeedback_title h2 {
+  font-size: 4.4rem;
+  margin: 10px 0px;
+  color: #222222;
+  font-weight: 600;
+  text-align: center;
+}
+
+.User-Reviews {
+  width: 100%;
+  /* background-color: chocolate; */
+  padding: 10px 10px;
+  max-height: 600px;
+  position: relative;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+}
+.expandSettle {
+  max-height: 1000px;
+}
+
+.ReviewsOverlay::after {
+  content: "";
+  width: 100%;
+  height: 130px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.089),
+    rgb(255, 255, 255)
+  );
+}
+
+.ShowMore {
+  /* background-color: #828487; */
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+.ShowMore button {
+  font-size: 1.6rem;
+  padding: 10px 23px;
+  color: red;
+  letter-spacing: 0.5px;
+  background-color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.User-Reviews_col {
+  width: 32%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  margin-top: 20px;
+}
+
+.Five_Star {
+  display: flex;
+  gap: 6px;
+  color: yellow;
+  font-size: 1.7rem;
+}
+
+.User-Reviews_col p {
+  font-size: 1.6rem;
+  color: #212121;
+  margin: 10px 0px;
+}
+
+.userImage {
+  width: 40px;
+  height: auto;
+}
+
+.UserTitle h2 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.UserTitle span {
+  color: #828487;
+  font-size: 1.2rem;
+}
+
+/* FeaturesSection */
+
+.Our_App {
+  width: 100%;
+  /* background-color: sandybrown; */
+  padding: 10px;
+  margin: 10px 0px;
+}
+
+.feature_count {
+  width: 100%;
+  /* background-color: rebeccapurple; */
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.counting {
+  width: 100%;
+  /* background-color: #ccc9c9; */
+  padding: 10px 50px;
+  margin-top: 10px;
+}
+
+.counting h2 {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+.counting h2:nth-child(1) {
+  color: #ff5349;
+}
+
+.counting h2:nth-child(2) {
+  color: #222222;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+.counting h2:nth-child(2)::after {
+  content: "";
+  background-color: #8f8f8f;
+  width: 44%;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  left: 22px;
+}
+
+.counting h2:nth-child(2)::before {
+  content: "";
+  background-color: #8f8f8f;
+  width: 44%;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  right: 22px;
+}
+
+.installApp {
+  width: 100%;
+  /* background-color: darkgoldenrod; */
+  /* padding: 10px; */
+  margin: 20px 0px;
+}
+
+.installApp-col_1 {
+  width: 32%;
+  /* height: 100px; */
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 5px;
+  color: #222222;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.installApp-col_1 h3 {
+  font-size: 2.1rem;
+  font-weight: bold;
+}
+
+.installApp-col_1 h6 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.SpreadSmiles {
+  width: 100%;
+  border-radius: 15px;
+  background-color: #ff5349;
+  /* height: 50vh; */
+  padding: 10px 10px 0px 10px;
+  position: relative;
+  background-image: url("./assets/images/Line.png"),
+    url("./assets/images/Line2.png");
+  background-size: cover;
+  background-position: center center;
+  margin: 10px 0px;
+}
+
+.Smiles-Today-col_1 {
+  /* background-color: #212121; */
+  /* padding: 10px; */
+  width: 60%;
+}
+
+.ReasonSomeOne {
+  /* background-color: #ff5349; */
+  padding: 10px;
+  transform: translateY(45px);
+}
+.ReasonSomeOne h2 {
+  font-size: 5rem;
+  font-weight: 600;
+  line-height: 60px;
+  color: #fff;
+}
+
+.ReasonSomeOne p {
+  font-size: 1.6rem;
+  padding: 20px 0px;
+  letter-spacing: 0.5px;
+  color: #fff;
+  padding-right: 10px;
+}
+
+.bottomMobile {
+  /* background-color: #20b345; */
+  display: flex;
+  justify-content: end;
+}
+
+.iphone-image {
+  width: 42%;
+}
+
+.Smiles-Today-col_2 {
+  width: 40%;
+  /* background-color: #212121; */
+  /* padding: 10px; */
+  display: flex;
+  align-items: end;
+  justify-content: start;
+}
+
+.phoneBody {
+  /* background-color: cornflowerblue; */
+  padding: 20px 20px 0px 20px;
+  width: 76%;
+  margin-top: 10px;
+}
+
+.join_col_1 {
+  width: 50%;
+}
+
+.join_col_1 .ReasonSomeOne {
+  transform: translateY(0px);
+}
+
+.PlayStore_btn {
+  width: 100%;
+  /* background-color: rebeccapurple; */
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.AppleplayStore {
+  background-color: #fff;
+  border-radius: 100px;
+  padding: 8px 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.AppleplayStore img {
+  width: 21px;
+}
+
+.AppstoreDownload span {
+  font-size: 1rem;
+  color: #525252;
+  text-transform: uppercase;
+}
+
+.AppstoreDownload h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.Phonefull {
+  width: 50%;
+  /* background-color: #212121; */
+  /* padding: 5px; */
+  height: 100%;
+}
+
+.PhoneHalf {
+  transform: translateX(-25px);
+}
+.JoinFun {
+  margin-top: 20px;
+  padding-top: 40px;
+  border-radius: 15px;
+  background-color: #ff5349;
+}

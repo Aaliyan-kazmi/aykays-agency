@@ -1,0 +1,351 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primay-hero-bg: red;
+}
+
+html {
+  font-size: 10px;
+
+  font-family: "Roboto", sans-serif;
+}
+
+.row_set {
+  display: flex;
+  justify-content: space-between;
+  /* background-color: teal; */
+  /* padding: 10px; */
+}
+
+/* responsiveness */
+
+@media screen and (max-width: 1200px) {
+  .Custom_container {
+    width: 990px !important;
+  }
+  .heroHeading h1 {
+    font-size: 5rem !important;
+    line-height: 55px !important;
+  }
+  .main_hero {
+    margin-top: 0px !important;
+  }
+  /* .Image_Placeholder {
+    width: 70%;
+  } */
+  .Image_Placeholder img {
+    transform: translateY(40px) !important;
+  }
+  .real_time_Chat {
+    padding: 20px !important;
+    background-color: rebeccapurple;
+  }
+  .Click_Sparks_Title h2 {
+    font-size: 4rem !important;
+  }
+  .ConnectHub_Col_1 {
+    display: flex !important;
+    align-items: center !important;
+    padding: 0px !important;
+  }
+  .UserFeedback_title h2 {
+    font-size: 4rem !important;
+  }
+  .ReasonSomeOne h2 {
+    font-size: 4rem !important;
+  }
+  .PlayStore_btn {
+    padding: 0px !important;
+  }
+  .ReasonSomeOne p {
+    padding: 12px 0px;
+  }
+  .join_col_1 .ReasonSomeOne {
+    padding: 0px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .Custom_container {
+    width: 765px !important;
+  }
+  .heroHeading h1 {
+    font-size: 4rem !important;
+    line-height: 55px;
+  }
+  .Image_Placeholder img {
+    transform: translateY(3px) !important;
+  }
+  .Side_message {
+    display: none !important;
+  }
+  .Image_Placeholder {
+    width: 70% !important;
+  }
+  .Meet_AnyTime {
+    margin-top: 10px !important;
+  }
+  .real_time_Chat {
+    width: 48% !important;
+  }
+  .Click_Sparks_Title h2 {
+    font-size: 3.1rem !important;
+    line-height: 40px !important;
+    margin-top: 0px !important;
+  }
+  .Click_Sparks_Title p {
+    font-size: 1.5rem !important;
+  }
+  .conction_001 {
+    /* background-color: rgb(126, 43, 43); */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+  .ConnectHub_Col_1 {
+    width: 100% !important;
+  }
+  .mobileImage {
+    padding: 10px 60px;
+  }
+  .counting h2:nth-child(2)::after {
+    width: 39% !important;
+  }
+  .counting h2:nth-child(2)::before {
+    width: 39% !important;
+  }
+  .bottomMobile {
+    display: none !important;
+  }
+  .ReasonSomeOne {
+    transform: translateY(0px) !important;
+    margin: 20px 0px;
+  }
+  .phoneBody {
+    width: 90% !important;
+  }
+  .ReasonSomeOne h2 {
+    line-height: 55px;
+  }
+  .User-Reviews_col {
+    width: 49% !important;
+  }
+  .PhoneHalf {
+    display: none !important;
+  }
+  .join_col_01 {
+    width: 70% !important;
+    background-color: aqua;
+  }
+  .Phonefull {
+    width: 90%;
+  }
+  .join_col_012 {
+    width: 60% !important;
+    /* background-color: pink; */
+  }
+  .join_col_022 {
+    width: 40% !important;
+    /* background-color: aqua; */
+  }
+  .Phonefull {
+    width: 100% !important;
+  }
+  .ReasonSomeOne p {
+    padding: 10px 0px;
+  }
+}
+
+.headingset {
+  display: none !important;
+  font-weight: 600;
+  line-height: 55px;
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  .Custom_container {
+    width: 100% !important;
+  }
+  .row_set {
+    flex-direction: column;
+  }
+  .hero_left {
+    width: 100% !important;
+    /* background-color: aquamarine; */
+  }
+  .heroHeading h1 {
+    display: none !important;
+  }
+  .heroHeading h3 {
+    display: block !important;
+    font-size: 4.5rem !important;
+    text-align: start;
+    color: #fff;
+  }
+  .main_hero {
+    margin-top: 20px !important;
+  }
+  .sectionTitle h2 {
+    font-size: 3rem !important;
+  }
+  .sectionTitle h4 {
+    font-size: 1.8rem !important;
+  }
+
+  .real_time_Chat {
+    width: 100% !important;
+  }
+  .Click_Sparks_Title h2 {
+    font-size: 2.6rem !important;
+    /* text-align: center; */
+  }
+  .mobileImage {
+    padding: 0px !important;
+  }
+  .counting {
+    display: none !important;
+  }
+
+  .installApp-col_1 {
+    padding: 30px 15px !important;
+  }
+  .installApp-col_1 h3 {
+    font-size: 1.9rem !important;
+  }
+  .installApp-col_1 h6 {
+    font-size: 1.3rem !important;
+  }
+  .ReasonSomeOne {
+    margin-bottom: 0px !important;
+  }
+  .ReasonSomeOne h2 {
+    font-size: 4rem !important;
+    line-height: 50px !important;
+  }
+  .SpreadSmiles {
+    margin: 0px !important;
+  }
+
+  .Smiles-Today {
+    flex-direction: column;
+  }
+  .Smiles-Today-col_1 {
+    width: 100% !important;
+  }
+  .Smiles-Today-col_2 {
+    width: 100% !important;
+    /* background-color: rebeccapurple; */
+    display: flex;
+
+    justify-content: center !important;
+    align-items: center;
+  }
+  .phoneBody {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 0px !important;
+  }
+  .phoneBody {
+    width: 60% !important;
+  }
+  .join_col_1 {
+    width: 100% !important;
+    /* background-color: aqua; */
+    padding: 20px 20px 0px 20px;
+  }
+  .Phonefull {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+}
+@media screen and (max-width: 650px) {
+  .User-Reviews_col {
+    width: 100% !important;
+  }
+  .User-Reviews {
+    padding: 0px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .installApp {
+    flex-direction: column;
+  }
+  .installApp-col_1 {
+    width: 100% !important;
+    margin-bottom: 13px;
+  }
+  .feature_count {
+    margin-top: 0px !important;
+  }
+  .phoneBody {
+    width: 70% !important;
+  }
+  .UserFeedback_title h2 {
+    font-size: 3rem !important;
+  }
+  .expandSettle {
+    max-height: 892px !important;
+    overflow: scroll !important;
+  }
+  .ReasonSomeOne h2 {
+    font-size: 3rem !important;
+    line-height: 40px !important;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .heroHeading h3 {
+    font-size: 3rem !important;
+    line-height: 40px;
+  }
+  .phoneBody {
+    width: 80% !important;
+  }
+  .User-Reviews_col p {
+    font-size: 1.5rem !important;
+  }
+  .PlayStore_btn {
+    flex-direction: column;
+    align-items: start;
+    justify-self: start;
+  }
+  .Phonefull {
+    margin-top: -10px;
+  }
+  .Phonefull {
+    padding: 0px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .sectionTitle h2 {
+    font-size: 2.7rem !important;
+  }
+  .sectionTitle h4 {
+    font-size: 1.6rem !important;
+  }
+  .chat_heading {
+    font-size: 1.5rem !important;
+  }
+  .chat_para {
+    font-size: 1.4rem !important;
+  }
+  .Click_Sparks_Title h2 {
+    font-size: 2.2rem !important;
+    text-align: center;
+  }
+
+  .Short_Video .chat_para {
+    font-size: 1.4rem !important;
+  }
+  .Short_Video {
+    padding: 18px 30px 5px 20px;
+    padding-right: 9px;
+  }
+  .phoneBody {
+    width: 90% !important;
+  }
+}
